@@ -12,7 +12,7 @@
 
 
 &nbsp;<br>
-## 0.91
+## 0.9.1
 ### General
     Improved docstrings on many files
     Moved nlp into a separate package
