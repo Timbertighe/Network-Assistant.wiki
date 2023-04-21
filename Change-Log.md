@@ -1,5 +1,11 @@
 # Change Log
 ## 0.10
+### Task Scheduling
+    Added task scheduling
+    Daily tasks can be run, calling on the functions in plugins
+    Added schedule_tasks.py and tasks.yaml to the core folder
+    Scheduled tasks are read from tasks.yaml during startup, and scheduled then
+
 ### General
     Added better error handling when writing to SQL
     Added troubleshooting information when writing to an SQL table
