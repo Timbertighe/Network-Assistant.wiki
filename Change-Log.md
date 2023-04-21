@@ -1,4 +1,9 @@
 # Change Log
+## 0.10
+### General
+    Added better error handling when writing to SQL
+    Added troubleshooting information when writing to an SQL table
+
 
 &nbsp;<br>
 ## 0.91
